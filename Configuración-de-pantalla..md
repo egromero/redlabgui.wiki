@@ -15,3 +15,11 @@ Section "InputClass"
 EndSection
 ```
 
+
+Python Boot:
+En `raspi-config` activar el autologin de desktop. 
+Editar el archivo `profile` ubicado en `/etc/profile`
+Agregar la linea:
+```bash
+python3 /home/pi/redlabgui/main.py
+```
