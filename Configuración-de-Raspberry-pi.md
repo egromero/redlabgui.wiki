@@ -32,3 +32,12 @@ nota: fijarse en la hora y fecha.
 `git checkout 8cce26b`
 `cd SPI-Py`
 `sudo python3 setup.py install`
+
+
+Configuración para iniciar al prenderse. 
+
+`sudo nano /etc/xdg/lxsession/LXDE-pi/autostart`
+
+Agregar al final
+
+`@python3 /home/pi/redlabgui/main.py`
