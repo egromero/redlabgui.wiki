@@ -1,5 +1,10 @@
 ### Instalación de dependencias
 
+1. Actualizar Raspberry
+
+`sudo apt update`
+
+nota: fijarse en la hora y fecha.
 
 1. Instalación de github
  
