@@ -12,7 +12,7 @@ nota: fijarse en la hora y fecha.
 
 2. Clonar repositorio
 
-`https://github.com/egromero/redlabgui.git`
+`git clone https://github.com/egromero/redlabgui.git`
 
 3. Instalación pyqt5
 
