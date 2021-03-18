@@ -3,8 +3,13 @@ Rotación:
 
 Agregar la linea `display_rotate=1` al archivo de configuración `/boot/config.txt`
 
+`sudo nano /boot/config.txt`
+
 Luego buscar el archivo de calibración ubicado en `/usr/share/X11/xorg.conf.d/` Buscar el que contiene la configuración de la interfaz touch.
 Se debe ver así. Agregando la linea de "option" 
+
+`cd /usr/share/X11/xorg.conf.d/`
+
 ```
 Section "InputClass"
         Identifier "libinput touchscreen catchall"
