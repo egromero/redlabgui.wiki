@@ -12,6 +12,10 @@ Se debe ver así. Agregando la linea de "option"
 
 `cd /usr/share/X11/xorg.conf.d/`
 
+`sudo nano 40-lib...`
+
+agregar la linea de `Option "Transforma..."` como el siguiente ejemplo.
+
 ```
 Section "InputClass"
         Identifier "libinput touchscreen catchall"
